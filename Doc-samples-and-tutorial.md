@@ -1,6 +1,10 @@
+# table of content
+1. [title](#title)
+2. [subtitle](#subtile)
+
 # title 
 
-## subtitle
+## subtitle 
 Welcome to the tech-writing wiki!
 
 
